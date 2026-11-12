@@ -48,11 +48,13 @@
     },
     "timeline": {
       "title": "Milestones",
+      "year2026": "Registered 3 designs for packaging containers",
       "year2025": "Launched 'Deungdae Salt The Flake' 3 premium salt products",
       "year2024": "Obtained deep-sea water extraction patent",
       "year2023": "Established process standardization for mineral analysis and crystal formation",
       "year2022": "Established deep-sea water mineral-based product development laboratory",
       "year2021": "Company established in Goseong-gun, Gangwon Province",
+      "event_2026_1": "Design Registration No. 30-1360019, 30-1360020, 30-1360021 (Packaging Container)",
       "event_2025_1": "Factory registered in Gangneung",
       "event_2025_2": "Launched 'Deungdae Salt The Flake' 3 product variants",
       "event_2025_3": "Launched premium flake salt brand capturing Gangneung's ocean",
@@ -69,6 +71,12 @@
       "event_2021_2": "Initiated deep-sea water crystallization research",
       "event_2021_3": "Commenced flake crystal structure stabilization experiments and prototype development",
       "items": [
+        {
+          "year": "2026",
+          "events": [
+            "Design Registration No. 30-1360019, 30-1360020, 30-1360021 (Packaging Container)"
+          ]
+        },
         {
           "year": "2025",
           "events": [
@@ -250,6 +258,7 @@
     "description": "Proven technology and quality management",
     "tabs": {
       "patents": "Patents",
+      "designs": "Designs",
       "certs": "Certificates"
     },
     "patent1": {
@@ -261,6 +270,21 @@
       "title": "Oil Press Machine for Extracting Seed Components of Medicinal Crops",
       "number": "Patent No. 10-2462843",
       "date": "Oct. 31, 2022"
+    },
+    "design1": {
+      "title": "Packaging Container",
+      "number": "Design Reg. No. 30-1360019",
+      "date": "Aug. 7, 2026"
+    },
+    "design2": {
+      "title": "Packaging Container",
+      "number": "Design Reg. No. 30-1360020",
+      "date": "Aug. 7, 2026"
+    },
+    "design3": {
+      "title": "Packaging Container",
+      "number": "Design Reg. No. 30-1360021",
+      "date": "Aug. 7, 2026"
     },
     "cert1": {
       "title": "Business Report Certificate"
