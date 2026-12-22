@@ -549,9 +549,16 @@ body {
 
 @media (min-width: 1025px) {
   .products__grid {
-    grid-template-columns: repeat(3, 1fr);
     gap: var(--card-gap-desktop);
   }
+}
+
+.products__cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-2xl);
 }
 
 

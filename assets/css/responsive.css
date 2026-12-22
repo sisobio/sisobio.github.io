@@ -63,6 +63,10 @@
     width: 100%;
   }
   
+  .products__cta {
+    flex-direction: column;
+  }
+  
   /* Section Headers */
   .section__title {
     font-size: 1.75rem; /* 28px */
@@ -269,10 +273,6 @@
   
   /* Grids: 3 columns for most content */
   .business__grid {
-    grid-template-columns: repeat(3, 1fr);
-  }
-  
-  .products__grid {
     grid-template-columns: repeat(3, 1fr);
   }
   

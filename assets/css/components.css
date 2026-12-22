@@ -63,6 +63,19 @@
   transform: translateY(-2px);
 }
 
+/* Outline Button (for regular section backgrounds) */
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
 /* ==========================================
    CARDS
    ========================================== */

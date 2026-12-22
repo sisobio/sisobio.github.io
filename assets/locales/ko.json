@@ -178,9 +178,9 @@
         "특허 제10-2722001호 저온결정·층상건조 기술"
       ]
     },
-    "original100": {
+    "original150": {
       "name": "등대소금 오리지널",
-      "subtitle": "100g 병 타입",
+      "subtitle": "150g 병 타입",
       "description": "동해 해양심층수로 만든 청정 프리미엄 소금"
     },
     "pouch250": {
@@ -193,17 +193,27 @@
       "subtitle": "500g 파우치 타입",
       "description": "가족 단위 사용에 적합한 대용량 패키지"
     },
+    "giftset": {
+      "name": "등대소금 선물세트",
+      "subtitle": "총 250g (150g 1개 + 50g 2개)",
+      "description": "소중한 분께 마음을 전하는 프리미엄 소금 선물세트"
+    },
+    "links": {
+      "store": "등대소금 구매",
+      "story": "등대소금 이야기"
+    },
     "specs": {
       "weight": "용량",
       "type": "포장",
       "bottle": "병",
       "pouch": "파우치",
+      "giftset": "선물세트",
       "ingredient": "원료명 및 함량",
       "ingredientValue": "해양심층수 100%"
     },
     "items": [
       {
-        "name": "등대소금 더 플레이크 100g",
+        "name": "등대소금 더 플레이크 150g",
         "subtitle": "프리미엄 병 제품",
         "description": "고급스러운 병 용기에 담긴 프리미엄 라인. 깨끗한 플레이크 결정을 그대로 감상할 수 있으며, 식탁 위 조미료로 사용하기에 적합합니다.",
         "features": [
@@ -212,7 +222,7 @@
           "Na, Mg, Ca, K, Sr 등 필수 미네랄 함유",
           "미세플라스틱 0ppm 인증"
         ],
-        "weight": "100g",
+        "weight": "150g",
         "usage": "선물용, 테이블솔트"
       },
       {

@@ -178,9 +178,9 @@
         "Patent No. 10-2722001 Low-temperature crystallization & layered drying technology"
       ]
     },
-    "original100": {
+    "original150": {
       "name": "Deungdae Salt Original",
-      "subtitle": "100g Bottle Type",
+      "subtitle": "150g Bottle Type",
       "description": "Premium clean salt made from East Sea deep-sea water"
     },
     "pouch250": {
@@ -193,17 +193,27 @@
       "subtitle": "500g Pouch Type",
       "description": "Large package suitable for family use"
     },
+    "giftset": {
+      "name": "Deungdae Salt Gift Set",
+      "subtitle": "250g Total (150g × 1 + 50g × 2)",
+      "description": "Premium salt gift set for someone special"
+    },
+    "links": {
+      "store": "Buy Deungdae Salt",
+      "story": "Deungdae Salt Story"
+    },
     "specs": {
       "weight": "Weight",
       "type": "Package",
       "bottle": "Bottle",
       "pouch": "Pouch",
+      "giftset": "Gift Set",
       "ingredient": "Ingredients",
       "ingredientValue": "Deep Sea Water 100%"
     },
     "items": [
       {
-        "name": "Deungdae Salt The Flake 100g",
+        "name": "Deungdae Salt The Flake 150g",
         "subtitle": "Premium Bottle Product",
         "description": "Premium line in an elegant bottle container. Perfect for table use as you can appreciate the clean flake crystals through the transparent glass.",
         "features": [
@@ -212,7 +222,7 @@
           "Contains essential minerals (Na, Mg, Ca, K, Sr)",
           "Microplastic 0ppm certified"
         ],
-        "weight": "100g",
+        "weight": "150g",
         "usage": "Gifts, Table salt"
       },
       {

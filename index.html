@@ -346,20 +346,54 @@
         <!-- Product Cards Grid -->
         <div class="products__grid">
           
-          <!-- Product 1: Original 100g -->
+          <!-- Product 1: Gift Set 250g (150g x1 + 50g x2) -->
           <article class="product-card">
             <div class="product-card__image">
               <picture>
-                <source media="(min-width: 1025px)" srcset="./assets/images/products/product_100g_large.webp">
-                <source media="(min-width: 768px)" srcset="./assets/images/products/product_100g_medium.webp">
-                <img src="./assets/images/products/product_100g_small.webp" alt="등대소금 오리지널 100g" loading="lazy">
+                <source media="(min-width: 1025px)" srcset="./assets/images/products/product_giftset_large.webp">
+                <source media="(min-width: 768px)" srcset="./assets/images/products/product_giftset_medium.webp">
+                <img src="./assets/images/products/product_giftset_small.webp" alt="등대소금 선물세트 250g (150g 1개, 50g 2개)" loading="lazy">
               </picture>
               <span class="product-card__badge" data-i18n="products.badge">NEW</span>
             </div>
             <div class="product-card__content">
-              <h3 class="product-card__title" data-i18n="products.original100.name">등대소금 오리지널</h3>
-              <p class="product-card__subtitle" data-i18n="products.original100.subtitle">100g 병 타입</p>
-              <p class="product-card__description" data-i18n="products.original100.description">
+              <h3 class="product-card__title" data-i18n="products.giftset.name">등대소금 선물세트</h3>
+              <p class="product-card__subtitle" data-i18n="products.giftset.subtitle">총 250g (150g 1개 + 50g 2개)</p>
+              <p class="product-card__description" data-i18n="products.giftset.description">
+                소중한 분께 마음을 전하는 프리미엄 소금 선물세트
+              </p>
+              
+              <!-- Specs -->
+              <div class="product-card__specs">
+                <div class="spec-item">
+                  <span class="spec-item__label" data-i18n="products.specs.weight">용량</span>
+                  <span class="spec-item__value">250g</span>
+                </div>
+                <div class="spec-item">
+                  <span class="spec-item__label" data-i18n="products.specs.type">포장</span>
+                  <span class="spec-item__value" data-i18n="products.specs.giftset">선물세트</span>
+                </div>
+                <div class="spec-item">
+                  <span class="spec-item__label" data-i18n="products.specs.ingredient">원료명 및 함량</span>
+                  <span class="spec-item__value" data-i18n="products.specs.ingredientValue">해양심층수 100%</span>
+                </div>
+              </div>
+            </div>
+          </article>
+          
+          <!-- Product 2: Original 150g -->
+          <article class="product-card">
+            <div class="product-card__image">
+              <picture>
+                <source media="(min-width: 1025px)" srcset="./assets/images/products/product_150g_large.webp">
+                <source media="(min-width: 768px)" srcset="./assets/images/products/product_150g_medium.webp">
+                <img src="./assets/images/products/product_150g_small.webp" alt="등대소금 오리지널 150g" loading="lazy">
+              </picture>
+            </div>
+            <div class="product-card__content">
+              <h3 class="product-card__title" data-i18n="products.original150.name">등대소금 오리지널</h3>
+              <p class="product-card__subtitle" data-i18n="products.original150.subtitle">150g 병 타입</p>
+              <p class="product-card__description" data-i18n="products.original150.description">
                 동해 해양심층수로 만든 청정 프리미엄 소금
               </p>
               
@@ -367,7 +401,7 @@
               <div class="product-card__specs">
                 <div class="spec-item">
                   <span class="spec-item__label" data-i18n="products.specs.weight">용량</span>
-                  <span class="spec-item__value">100g</span>
+                  <span class="spec-item__value">150g</span>
                 </div>
                 <div class="spec-item">
                   <span class="spec-item__label" data-i18n="products.specs.type">포장</span>
@@ -381,7 +415,7 @@
             </div>
           </article>
           
-          <!-- Product 2: Pouch 250g -->
+          <!-- Product 3: Pouch 250g -->
           <article class="product-card">
             <div class="product-card__image">
               <picture>
@@ -415,7 +449,7 @@
             </div>
           </article>
           
-          <!-- Product 3: Pouch 500g -->
+          <!-- Product 4: Pouch 500g -->
           <article class="product-card">
             <div class="product-card__image">
               <picture>
@@ -449,6 +483,12 @@
             </div>
           </article>
 
+        </div>
+        
+        <!-- Store / Blog Links -->
+        <div class="products__cta">
+          <a href="https://smartstore.naver.com/sisobio" class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-i18n="products.links.store">등대소금 구매</a>
+          <a href="https://blog.naver.com/thetracelab" class="btn btn-outline" target="_blank" rel="noopener noreferrer" data-i18n="products.links.story">등대소금 이야기</a>
         </div>
       </div>
     </section>
